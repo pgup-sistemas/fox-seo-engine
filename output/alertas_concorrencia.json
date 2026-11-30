@@ -1,5 +1,2228 @@
 {
-  "data": "2026-11-27",
-  "total": 0,
-  "alertas": []
+  "data": "2026-11-30",
+  "total": 220,
+  "alertas": [
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Sistema de Freios em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Sistema de Freios",
+      "concorrente": "encontramanaus.com.br",
+      "detalhe": "encontramanaus.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Troca de Óleo e Filtros em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "encontramanausam.com.br",
+      "detalhe": "encontramanausam.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "shoppingdospneus.com.br",
+      "detalhe": "shoppingdospneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_GANHOU_POSICAO",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 6,
+      "agora": 5,
+      "detalhe": "Fox subiu da posição 6 para 5",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Fluido de Câmbio Automático em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "especializadamoria.com.br",
+      "detalhe": "especializadamoria.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "trocaoevolucaocar.com.br",
+      "detalhe": "trocaoevolucaocar.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "eucaturpneus.com.br",
+      "detalhe": "eucaturpneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Pneus Agrícolas e OTR em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "pigneu.com.br",
+      "detalhe": "pigneu.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "conti.com.br",
+      "detalhe": "conti.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Alinhamento de Caminhões e Carretas em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "shoppingdospneus.com.br",
+      "detalhe": "shoppingdospneus.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "portalflagrante.com.br",
+      "detalhe": "portalflagrante.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Manaus AM",
+      "cidade": "Manaus",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "manaus.am.gov.br",
+      "detalhe": "manaus.am.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_PERDEU_POSICAO",
+      "severidade": "ALTA",
+      "query": "Pneus e Geometria 3D em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 2,
+      "agora": 9,
+      "detalhe": "Fox caiu da posição 2 para 9",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Baterias Automotivas",
+      "concorrente": "rondoniatemtudo.ro.gov.br",
+      "detalhe": "rondoniatemtudo.ro.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_PERDEU_POSICAO",
+      "severidade": "ALTA",
+      "query": "Pneus e Geometria 3D em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 2,
+      "agora": 9,
+      "detalhe": "Fox caiu da posição 2 para 9",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Fluido de Câmbio Automático em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "cambioautomaticodobrasil.com.br",
+      "detalhe": "cambioautomaticodobrasil.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Fluido de Câmbio Automático em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "exiap.com.br",
+      "detalhe": "exiap.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "encontrabrasil.com.br",
+      "detalhe": "encontrabrasil.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "encontraportovelho.com",
+      "detalhe": "encontraportovelho.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Baterias Automotivas",
+      "concorrente": "rondoniatemtudo.ro.gov.br",
+      "detalhe": "rondoniatemtudo.ro.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Fluido de Câmbio Automático em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "cambioautomaticodobrasil.com.br",
+      "detalhe": "cambioautomaticodobrasil.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Fluido de Câmbio Automático em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "exiap.com.br",
+      "detalhe": "exiap.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "encontrabrasil.com.br",
+      "detalhe": "encontrabrasil.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "encontraportovelho.com",
+      "detalhe": "encontraportovelho.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Recapagem de Pneus em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Recapagem de Pneus",
+      "antes": 9,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Recapagem de Pneus em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "encontraportovelho.com",
+      "detalhe": "encontraportovelho.com entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "guiapj.com.br",
+      "detalhe": "guiapj.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_PERDEU_POSICAO",
+      "severidade": "MEDIA",
+      "query": "Pneus e Geometria 3D em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 2,
+      "agora": 3,
+      "detalhe": "Fox caiu da posição 2 para 3",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "NOVO_CONCORRENTE_TOP3",
+      "severidade": "MEDIA",
+      "query": "Pneus Agrícolas e OTR em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "bertotratores.com.br",
+      "detalhe": "bertotratores.com.br entrou no Top 3 para esta busca",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Porto Velho RO",
+      "cidade": "Porto Velho",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "autotoppneus.com.br",
+      "detalhe": "autotoppneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Baterias Automotivas",
+      "concorrente": "rondoniatemtudo.ro.gov.br",
+      "detalhe": "rondoniatemtudo.ro.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Baterias Automotivas",
+      "concorrente": "guiacidade.com.br",
+      "detalhe": "guiacidade.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "revendasdepneus.com.br",
+      "detalhe": "revendasdepneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "autocidade.com",
+      "detalhe": "autocidade.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "jptech.com.br",
+      "detalhe": "jptech.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "diariocidade.com",
+      "detalhe": "diariocidade.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "tecfil.com.br",
+      "detalhe": "tecfil.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "inovar-refrigeracao.ueniweb.com",
+      "detalhe": "inovar-refrigeracao.ueniweb.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "svautopecas.com",
+      "detalhe": "svautopecas.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "guiacidade.com.br",
+      "detalhe": "guiacidade.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "autoesporte.globo.com",
+      "detalhe": "autoesporte.globo.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "mobiauto.com.br",
+      "detalhe": "mobiauto.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "blog.texaco.com.br",
+      "detalhe": "blog.texaco.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "renoppneus.com.br",
+      "detalhe": "renoppneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "cnpj.biz",
+      "detalhe": "cnpj.biz saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "reforceimplementos.com.br",
+      "detalhe": "reforceimplementos.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "guiadotrc.com.br",
+      "detalhe": "guiadotrc.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Pneus e Geometria 3D em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 3,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneus e Geometria 3D",
+      "concorrente": "isautocenter.com.br",
+      "detalhe": "isautocenter.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Ariquemes RO",
+      "cidade": "Ariquemes",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "autocidade.com",
+      "detalhe": "autocidade.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Sistema de Freios",
+      "concorrente": "motospace.com.br",
+      "detalhe": "motospace.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Sistema de Freios",
+      "concorrente": "guiajipa.com.br",
+      "detalhe": "guiajipa.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Sistema de Freios",
+      "concorrente": "guiacidade.com.br",
+      "detalhe": "guiacidade.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Baterias Automotivas",
+      "concorrente": "rondoniatemtudo.ro.gov.br",
+      "detalhe": "rondoniatemtudo.ro.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Baterias Automotivas",
+      "concorrente": "applocal.com.br",
+      "detalhe": "applocal.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "motospace.com.br",
+      "detalhe": "motospace.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "paginaamarela.com.br",
+      "detalhe": "paginaamarela.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "jiparana.hyundaicometa.com.br",
+      "detalhe": "jiparana.hyundaicometa.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "econodata.com.br",
+      "detalhe": "econodata.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "getninjas.com.br",
+      "detalhe": "getninjas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "exiap.com.br",
+      "detalhe": "exiap.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "buscja.com",
+      "detalhe": "buscja.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "vipfesta.com.br",
+      "detalhe": "vipfesta.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "paranapecas.net.br",
+      "detalhe": "paranapecas.net.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "rondonia.ro.gov.br",
+      "detalhe": "rondonia.ro.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "ji-parana.infoisinfo-br.com",
+      "detalhe": "ji-parana.infoisinfo-br.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "guiafacil.com",
+      "detalhe": "guiafacil.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "molasjiparana.com.br",
+      "detalhe": "molasjiparana.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "guiacidade.com.br",
+      "detalhe": "guiacidade.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Pneus e Geometria 3D em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 1,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Pneus e Geometria 3D",
+      "concorrente": "gppneus.com.br",
+      "detalhe": "gppneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "commercial.bridgestone.com.br",
+      "detalhe": "commercial.bridgestone.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Ji-Paraná RO",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "applocal.com.br",
+      "detalhe": "applocal.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Alinhamento e Balanceamento em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento e Balanceamento",
+      "antes": 9,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "tozzocacoal.com.br",
+      "detalhe": "tozzocacoal.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "guiacidade.com.br",
+      "detalhe": "guiacidade.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "inteligue.com.br",
+      "detalhe": "inteligue.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Troca de Óleo e Filtros em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Troca de Óleo e Filtros",
+      "antes": 5,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Sistema de Freios",
+      "concorrente": "autocidade.com",
+      "detalhe": "autocidade.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Sistema de Freios",
+      "concorrente": "topbikecacoal.com.br",
+      "detalhe": "topbikecacoal.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "tozzocacoal.com.br",
+      "detalhe": "tozzocacoal.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "acheioprofissional.com.br",
+      "detalhe": "acheioprofissional.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "econodata.com.br",
+      "detalhe": "econodata.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "acheioprofissional.com.br",
+      "detalhe": "acheioprofissional.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Baterias Automotivas",
+      "concorrente": "paginaamarela.com.br",
+      "detalhe": "paginaamarela.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "cursosavante.com.br",
+      "detalhe": "cursosavante.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "cnnbrasil.com.br",
+      "detalhe": "cnnbrasil.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Pneus Agrícolas e OTR em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Pneus Agrícolas e OTR",
+      "antes": 3,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "pneugreen.com.br",
+      "detalhe": "pneugreen.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "gppneus.com.br",
+      "detalhe": "gppneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "minaspneus.com.br",
+      "detalhe": "minaspneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Alinhamento de Caminhões e Carretas em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "antes": 3,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "newsrondonia.com.br",
+      "detalhe": "newsrondonia.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "guiadotrc.com.br",
+      "detalhe": "guiadotrc.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "fitcar.pt",
+      "detalhe": "fitcar.pt saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "paginaamarela.com.br",
+      "detalhe": "paginaamarela.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "guiafacil.com",
+      "detalhe": "guiafacil.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "total-ar-climatizacao.ueniweb.com",
+      "detalhe": "total-ar-climatizacao.ueniweb.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Cacoal RO",
+      "cidade": "Cacoal",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "silvapecasrefrigeracao.com.br",
+      "detalhe": "silvapecasrefrigeracao.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "pecasbitts.com.br",
+      "detalhe": "pecasbitts.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "voldiesel.com.br",
+      "detalhe": "voldiesel.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "casadasuspensaors.com.br",
+      "detalhe": "casadasuspensaors.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "liguecerto.com",
+      "detalhe": "liguecerto.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "voldiesel.com.br",
+      "detalhe": "voldiesel.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Alinhamento e Balanceamento em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Alinhamento e Balanceamento",
+      "antes": 10,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "costacardan.com.br",
+      "detalhe": "costacardan.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Sistema de Freios",
+      "concorrente": "semtran.vilhena.ro.gov.br",
+      "detalhe": "semtran.vilhena.ro.gov.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Sistema de Freios",
+      "concorrente": "voldiesel.com.br",
+      "detalhe": "voldiesel.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Sistema de Freios",
+      "concorrente": "extraderondonia.com.br",
+      "detalhe": "extraderondonia.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Pneus e Geometria 3D em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 3,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Pneus e Geometria 3D",
+      "concorrente": "gppneus.com.br",
+      "detalhe": "gppneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Pneus e Geometria 3D",
+      "concorrente": "zanettepneus.com.br",
+      "detalhe": "zanettepneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Baterias Automotivas",
+      "concorrente": "paginaamarela.com.br",
+      "detalhe": "paginaamarela.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "vilhena.skylinq.com.br",
+      "detalhe": "vilhena.skylinq.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "girioli.com",
+      "detalhe": "girioli.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "mechameaqui.com.br",
+      "detalhe": "mechameaqui.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "ohub.com.br",
+      "detalhe": "ohub.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "redetopoficina.com.br",
+      "detalhe": "redetopoficina.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "girioli.com",
+      "detalhe": "girioli.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "voldiesel.com.br",
+      "detalhe": "voldiesel.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "girioli.com",
+      "detalhe": "girioli.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "fastcarbrasil.com.br",
+      "detalhe": "fastcarbrasil.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "autozone.com",
+      "detalhe": "autozone.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Recapagem de Pneus em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Recapagem de Pneus",
+      "antes": 9,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "fox-pneus-caminhoesvilhena.localo.site",
+      "detalhe": "fox-pneus-caminhoesvilhena.localo.site saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "vachileski.com.br",
+      "detalhe": "vachileski.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "guiafacil.com",
+      "detalhe": "guiafacil.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "guia.riobranco.br",
+      "detalhe": "guia.riobranco.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "listaamarela.com.br",
+      "detalhe": "listaamarela.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento e Balanceamento em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Alinhamento e Balanceamento",
+      "concorrente": "riobrancopneusac.com.br",
+      "detalhe": "riobrancopneusac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "gppneus.com.br",
+      "detalhe": "gppneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "chassilaser.com.br",
+      "detalhe": "chassilaser.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "reforceimplementos.com.br",
+      "detalhe": "reforceimplementos.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Vilhena RO",
+      "cidade": "Vilhena",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "caminhoesecarretas.com.br",
+      "detalhe": "caminhoesecarretas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Pneus e Geometria 3D em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Pneus e Geometria 3D",
+      "antes": 8,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Pneus e Geometria 3D",
+      "concorrente": "piraipneus.com.br",
+      "detalhe": "piraipneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus e Geometria 3D em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Pneus e Geometria 3D",
+      "concorrente": "applocal.com.br",
+      "detalhe": "applocal.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "anuncioemfoco.com.br",
+      "detalhe": "anuncioemfoco.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Ar Condicionado Automotivo em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Ar Condicionado Automotivo",
+      "concorrente": "listatudo.com.br",
+      "detalhe": "listatudo.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Sistema de Freios",
+      "concorrente": "getninjas.com.br",
+      "detalhe": "getninjas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Sistema de Freios",
+      "concorrente": "encontrariobranco.com",
+      "detalhe": "encontrariobranco.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Freios em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Sistema de Freios",
+      "concorrente": "guiatelefone.com",
+      "detalhe": "guiatelefone.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "encontrariobranco.com.br",
+      "detalhe": "encontrariobranco.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Troca de Óleo e Filtros em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Troca de Óleo e Filtros",
+      "concorrente": "encontraac.com.br",
+      "detalhe": "encontraac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "Suspensão e Amortecedores em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Suspensão e Amortecedores",
+      "antes": 5,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "getninjas.com.br",
+      "detalhe": "getninjas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Suspensão e Amortecedores em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Suspensão e Amortecedores",
+      "concorrente": "grupomegaac.com.br",
+      "detalhe": "grupomegaac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Baterias Automotivas em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Baterias Automotivas",
+      "concorrente": "paginaamarela.com.br",
+      "detalhe": "paginaamarela.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "grupomegaac.com.br",
+      "detalhe": "grupomegaac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Injeção Eletrônica e Scanner em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Injeção Eletrônica e Scanner",
+      "concorrente": "encontrariobranco.com",
+      "detalhe": "encontrariobranco.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Sistema de Arrefecimento em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Sistema de Arrefecimento",
+      "concorrente": "triceleads.com",
+      "detalhe": "triceleads.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Recapagem de Pneus em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Recapagem de Pneus",
+      "concorrente": "riobrancopneus.com.br",
+      "detalhe": "riobrancopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "grupomegaac.com.br",
+      "detalhe": "grupomegaac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Fluido de Câmbio Automático em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Fluido de Câmbio Automático",
+      "concorrente": "pontobrancoauto.com.br",
+      "detalhe": "pontobrancoauto.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "guia.riobranco.br",
+      "detalhe": "guia.riobranco.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "grupomegaac.com.br",
+      "detalhe": "grupomegaac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Alinhamento de Caminhões e Carretas em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Alinhamento de Caminhões e Carretas",
+      "concorrente": "guiafacil.com",
+      "detalhe": "guiafacil.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "acheipneus.com.br",
+      "detalhe": "acheipneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "pontofrio.com.br",
+      "detalhe": "pontofrio.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "riobrancopneus.com.br",
+      "detalhe": "riobrancopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "Pneus Agrícolas e OTR em Rio Branco AC",
+      "cidade": "Rio Branco",
+      "servico": "Pneus Agrícolas e OTR",
+      "concorrente": "riobrancopneusac.com.br",
+      "detalhe": "riobrancopneusac.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "amazon.com.br",
+      "detalhe": "amazon.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "pneu 175/70 R14 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 175/70 R14",
+      "antes": 2,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "manausrodas.com.br",
+      "detalhe": "manausrodas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "redemanaus.com.br",
+      "detalhe": "redemanaus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "pneu 185/65 R15 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 185/65 R15",
+      "antes": 8,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "buscape.com.br",
+      "detalhe": "buscape.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "buscape.com.br",
+      "detalhe": "buscape.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "atacadaopneus.com.br",
+      "detalhe": "atacadaopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 175/70 R14 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 175/70 R14",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "pneu 185/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 185/65 R15",
+      "antes": 1,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "ofertasmanaus.com",
+      "detalhe": "ofertasmanaus.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "manausrodas.com.br",
+      "detalhe": "manausrodas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "acheipneus.com.br",
+      "detalhe": "acheipneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "acheipneus.com.br",
+      "detalhe": "acheipneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "shopee.com.br",
+      "detalhe": "shopee.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "atacadaopneus.com.br",
+      "detalhe": "atacadaopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 185/65 R15 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 185/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "pneu 195/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 195/65 R15",
+      "antes": 3,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "ofertasmanaus.com",
+      "detalhe": "ofertasmanaus.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "redemanaus.com.br",
+      "detalhe": "redemanaus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "es.redemanaus.com.br",
+      "detalhe": "es.redemanaus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "atacadaopneus.com.br",
+      "detalhe": "atacadaopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "pirelli.com",
+      "detalhe": "pirelli.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 195/65 R15 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 195/65 R15",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "olx.com.br",
+      "detalhe": "olx.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "michelin.com.br",
+      "detalhe": "michelin.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "michelin.com.br",
+      "detalhe": "michelin.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "pneu 205/55 R16 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 205/55 R16",
+      "antes": 3,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "ofertasmanaus.com",
+      "detalhe": "ofertasmanaus.com saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "redemanaus.com.br",
+      "detalhe": "redemanaus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "manausrodas.com.br",
+      "detalhe": "manausrodas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneubest.com.br",
+      "detalhe": "pneubest.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Porto Velho",
+      "cidade": "Porto Velho",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "manausrodas.com.br",
+      "detalhe": "manausrodas.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Manaus",
+      "cidade": "Manaus",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneubest.com.br",
+      "detalhe": "pneubest.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "atacadaopneus.com.br",
+      "detalhe": "atacadaopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/55 R16 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 205/55 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "carrefour.com.br",
+      "detalhe": "carrefour.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "atacadaopneus.com.br",
+      "detalhe": "atacadaopneus.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Ariquemes",
+      "cidade": "Ariquemes",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneubest.com.br",
+      "detalhe": "pneubest.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Ji-Paraná",
+      "cidade": "Ji-Paraná",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "FOX_SAIU_TOP10",
+      "severidade": "ALTA",
+      "query": "pneu 205/60 R16 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 205/60 R16",
+      "antes": 2,
+      "agora": null,
+      "detalhe": "Fox saiu do Top 10",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneubest.com.br",
+      "detalhe": "pneubest.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    },
+    {
+      "tipo": "CONCORRENTE_SAIU_TOP3",
+      "severidade": "POSITIVO",
+      "query": "pneu 205/60 R16 Vilhena",
+      "cidade": "Vilhena",
+      "servico": "Pneu 205/60 R16",
+      "concorrente": "pneustore.com.br",
+      "detalhe": "pneustore.com.br saiu do Top 3 — janela de oportunidade",
+      "data": "2026-11-30"
+    }
+  ]
 }
