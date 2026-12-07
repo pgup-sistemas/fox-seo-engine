@@ -1,5 +1,5 @@
 # Relatório Executivo — Rede Fox SEO Engine
-**Gerado em:** 30/11/2026 18:07
+**Gerado em:** 07/12/2026 18:14
 
 ## Resumo de KPIs
 - Páginas mapeadas: 160
@@ -10,12 +10,12 @@
 ## Status dos Módulos
 | Módulo | Status | Duração |
 |---|---|---|
-| crawler_site | ✅ OK | 0:00:17 |
+| crawler_site | ✅ OK | 0:00:23 |
 | gsc_auditor | ✅ OK | 0:00:00 |
-| serp_scanner | ✅ OK | 0:00:36 |
-| core_web_vitals | ✅ OK | 0:01:32 |
+| serp_scanner | ✅ OK | 0:00:47 |
+| core_web_vitals | ✅ OK | 0:01:29 |
 | gap_analyzer | ✅ OK | 0:00:00 |
-| reviews_monitor | ✅ OK | 0:00:02 |
+| reviews_monitor | ✅ OK | 0:00:03 |
 | indexing_pusher | ✅ OK | 0:00:00 |
 | catalogo_insights | ✅ OK | 0:00:00 |
 | dashboard_builder | ✅ OK | 0:00:00 |
